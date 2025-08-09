@@ -2,3 +2,4 @@
 
 ## 뉴스 분석 agent
 * [[ NLTK-Natural-Language-Toolkit ]]
+* [[ TF‐IDF-(Term-Frequency‐Inverse-Document-Frequency) ]]
