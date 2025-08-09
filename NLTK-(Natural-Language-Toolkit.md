@@ -76,7 +76,7 @@ pos_tags = pos_tag(tokens)
 # 결과: [('The', 'DT'), ('quick', 'JJ'), ('brown', 'JJ'), ('fox', 'NN'), ('jumps', 'VBZ')]
 ```
 
-### 텍스트 전처리 파이프라인
+### 5. 텍스트 전처리 파이프라인
 ```python
 import nltk
 from nltk.tokenize import sent_tokenize, word_tokenize
