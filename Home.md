@@ -6,4 +6,5 @@
 * [[ TF‐IDF-(Term-Frequency‐Inverse-Document-Frequency) ]]
 * [[ TF‐IDF---K‐means-클러스터링 ]]
 * [[ 토픽-모델링 ]]
+* [[ 문서-유사도(Document-Similarity) ]]
 * [[ Sentiment-Analysis(감정분석) ]]
