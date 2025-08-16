@@ -213,6 +213,7 @@ plt.xticks(rotation=45)
 - 그래프 전체적인 패턴 파악에 도움
 """
 plt.grid(True, alpha=0.3)
+plt.show()
 
 # 4-2. 막대 그래프 (Bar Plot)
 plt.subplot(2, 2, 2)
