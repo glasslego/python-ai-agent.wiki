@@ -7,6 +7,7 @@
 * [[ NumPy-기초-예제 ]]
 * [[ Pandas와-NumPy-사용-예제 ]]
 * [[ Matplotlib-&-Seaborn-예제 ]]
+* [[ Python-datetime-라이브러리 ]]
 
 ### 뉴스 데이터 분석
 * [[ NLTK-Natural-Language-Toolkit ]]
