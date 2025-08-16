@@ -6,6 +6,7 @@
 * [[ Pandas-DataFrame--실습 ]]
 * [[ NumPy-기초-예제 ]]
 * [[ Pandas와-NumPy-사용-예제 ]]
+* [[ Matplotlib-&-Seaborn-예제 ]]
 
 ### 뉴스 데이터 분석
 * [[ NLTK-Natural-Language-Toolkit ]]
@@ -17,3 +18,4 @@
 
 ## 사용자 쿼리 플로우
 * [[ news-agent-사용자-쿼리-처리-플로우 ]]
+* [[ OpenAI-Chat-Completions-API-상세-설명 ]]
