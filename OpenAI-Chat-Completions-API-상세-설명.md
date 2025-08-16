@@ -1,5 +1,3 @@
-# OpenAI Chat Completions API 상세 설명
-
 ## 📋 기본 구조
 
 ```python
