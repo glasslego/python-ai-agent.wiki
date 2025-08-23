@@ -2,6 +2,7 @@
 
 # LLM 이란
 * [[ LLM-(Large-Language-Model)-소개 ]]
+* [[ LLM-활용-방법 ]]
 
 # 뉴스 분석 agent
 ## 데이터 분석 관련
