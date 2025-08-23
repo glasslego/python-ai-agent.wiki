@@ -1,5 +1,8 @@
 * [[Python 기반 simple AI 에이전트를 만들기 위한 TODO 리스트]]
 
+# LLM 이란
+* [[ LLM-(Large-Language-Model)-소개 ]]
+
 # 뉴스 분석 agent
 ## 데이터 분석 관련
 ### 데이터 전처리 관련
