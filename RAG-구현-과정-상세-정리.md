@@ -1,5 +1,3 @@
-# RAG 구현 과정 완전 정리
-
 ## 1. RAG(Retrieval-Augmented Generation) 개요
 
 ### 1.1 RAG의 정의
