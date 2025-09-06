@@ -1,3 +1,4 @@
+# simple agent 만들어 보기
 * [[Python 기반 simple AI 에이전트를 만들기 위한 TODO 리스트]]
 
 # LLM 이란
@@ -27,7 +28,7 @@
 * [[ 문서-유사도(Document-Similarity) ]]
 * [[ Sentiment-Analysis(감정분석) ]]
 
-## 사용자 쿼리 플로우
+### 사용자 쿼리 플로우
 * [[ news-agent-사용자-쿼리-처리-플로우 ]]
 * [[ OpenAI-Chat-Completions-API-상세-설명 ]]
 
