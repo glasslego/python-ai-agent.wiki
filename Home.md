@@ -4,6 +4,7 @@
 * [[ LLM-(Large-Language-Model)-소개 ]]
 * [[ LLM-활용-방법 ]]
 * [[ RAG-구현-과정-상세-정리 ]]
+* [[ LangChain과-Hugging-Face ]]
 
 # 뉴스 분석 agent
 ## 데이터 분석 관련
