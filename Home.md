@@ -24,4 +24,4 @@
 ## 사용자 쿼리 플로우
 * [[ news-agent-사용자-쿼리-처리-플로우 ]]
 * [[ OpenAI-Chat-Completions-API-상세-설명 ]]
-* [[ RAG(Retrieval‐Augmented-Generation) ]]
+* [[ RAG(Retrieval‐Augmented-Generation)-예시 ]]
