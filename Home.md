@@ -3,7 +3,11 @@
 # LLM 이란
 * [[ LLM-(Large-Language-Model)-소개 ]]
 * [[ LLM-활용-방법 ]]
+
+# RAG 과 LangChain
 * [[ RAG-구현-과정-상세-정리 ]]
+* [[ RAG(Retrieval‐Augmented-Generation)-예시 ]]
+* [[ LangChain-개념 ]]
 * [[ LangChain과-Hugging-Face ]]
 
 # 뉴스 분석 agent
@@ -26,4 +30,4 @@
 ## 사용자 쿼리 플로우
 * [[ news-agent-사용자-쿼리-처리-플로우 ]]
 * [[ OpenAI-Chat-Completions-API-상세-설명 ]]
-* [[ RAG(Retrieval‐Augmented-Generation)-예시 ]]
+
