@@ -16,10 +16,15 @@
 
 ## 주요 LLM 서비스 종류
 - ChatGPT - OpenAI의 대표 모델
+  - https://openai.com/chatgpt
 - Claude - Anthropic의 모델 (Haiku, Sonnet, Opus)
+  - https://claude.ai
 - Gemini - Google의 멀티모달 AI
+  - https://gemini.google.com
 - Perplexity - 검색 엔진 통합 AI
+  - https://www.perplexity.ai
 - DeepSeek - 중국 오픈소스 모델
+  - https://www.deepseek.com
 
 ### LLM 프로그래밍 경험의 중요성
 
