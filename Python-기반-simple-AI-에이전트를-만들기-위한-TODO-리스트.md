@@ -2,26 +2,25 @@
 ## 목표: python 프로젝트 환경을 설정하고, agent 핵심이 될 외부 API 연동 완료
 
 ### 프로젝트 생성
-- [ ] GitHub에서 simple-ai-agent 이름으로 새로운 원격 저장소(Repository) 생성하기
-- [ ] 내 컴퓨터에 프로젝트 폴더를 만들고, 생성한 원격 저장소를 git clone 하기
-- [ ] 개발 환경 설정
-- [ ] Python 가상환경 설정하기 (venv 또는 conda 사용)
+- [X] GitHub에서 simple-ai-agent 이름으로 새로운 원격 저장소(Repository) 생성하기
+- [X] 내 컴퓨터에 프로젝트 폴더를 만들고, 생성한 원격 저장소를 git clone 하기
+- [X] 개발 환경 설정
+- [X] Python 가상환경 설정하기 (venv 또는 conda 사용)
 
 ### 핵심 기능 구현
 - [ ] 기능 정의: 에이전트의 핵심 기능을 하나 정하기 (예: "오늘 서울 날씨 알려주기", "IT 분야 최신 뉴스 3개 요약하기")
 - [ ] API 선정: 정의한 기능에 필요한 외부 API 찾고 API Key 발급받기 (예: OpenWeatherMap, NewsAPI 등)
-- [ ] 코딩: requests 라이브러리로 API를 호출하고, 응답으로 받은 JSON 데이터를 파싱하여 원하는 정보만 추출하는 Python 함수 만들기
-- [ ] 버전 관리
-- [ ] git add . 와 git commit -m "Feat: Implement core API call function" 명령어로 첫 기능 구현을 로컬 저장소에 기록하기
-- [ ] git push로 GitHub 원격 저장소에 업로드하기
+- [X] 코딩: requests 라이브러리로 API를 호출하고, 응답으로 받은 JSON 데이터를 파싱하여 원하는 정보만 추출하는 Python 함수 만들기
+- [X] git add . 와 git commit -m "Feat: Implement core API call function" 명령어로 첫 기능 구현을 로컬 저장소에 기록하기
+- [X] git push로 GitHub 원격 저장소에 업로드하기
 
 # 2주차: LLM 연동 및 프롬프트 엔지니어링
 ## 목표: LLM의 기본 원리 이해, Prompt 설계법 익히기
 
 ### LLM 연동
 - [ ] LLM 연동 작업을 위한 새로운 브랜치(branch) 생성하기 (git checkout -b feature/llm-integration)
-- [ ] OpenAI 또는 다른 LLM 서비스의 API Key 발급받기
-- [ ] openai 라이브러리 설치
+- [X] OpenAI 또는 다른 LLM 서비스의 API Key 발급받기
+- [X] OpenAI 라이브러리 설치
 - [ ] 1주차에 얻은 데이터를 LLM에게 전달하여, 사람이 이해하기 쉬운 문장으로 답변을 생성하도록 요청하는 함수 구현하기
 
 ### 프롬프트 엔지니어링
