@@ -4,6 +4,7 @@
 # LLM 이란
 * [[ LLM-(Large-Language-Model)-소개 ]]
 * [[ LLM-활용-방법 ]]
+* [[ LLM(대규모-언어-모델)-활용-가이드 ]]
 
 # RAG 과 LangChain
 * [[ RAG-구현-과정-상세-정리 ]]
