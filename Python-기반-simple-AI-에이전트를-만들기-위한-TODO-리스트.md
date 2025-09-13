@@ -18,24 +18,22 @@
 ## 목표: LLM의 기본 원리 이해, Prompt 설계법 익히기
 
 ### LLM 연동
-- [ ] LLM 연동 작업을 위한 새로운 브랜치(branch) 생성하기 (git checkout -b feature/llm-integration)
 - [X] OpenAI 또는 다른 LLM 서비스의 API Key 발급받기
 - [X] OpenAI 라이브러리 설치
 - [ ] 1주차에 얻은 데이터를 LLM에게 전달하여, 사람이 이해하기 쉬운 문장으로 답변을 생성하도록 요청하는 함수 구현하기
 
 ### 프롬프트 엔지니어링
-- [ ] 프롬프트 설계: LLM이 원하는 역할을 명확히 수행하도록 지시하는 프롬프트(Prompt) 초안 작성하기 (예: "너는 날씨 캐스터야. 다음 데이터를 가지고 오늘 날씨를 친절하게 설명해줘.")
-- [ ] 실험: temperature, max_tokens 같은 파라미터를 바꿔보며 가장 자연스러운 답변을 찾는 실험 진행하기
-- [ ] 버전 관리
-- [ ] LLM 연동 기능 구현 내용을 commit하고 push하기
-- [ ] GitHub에서 main 브랜치로 Pull Request(PR)를 생성하고, 직접 merge하며 코드 합치기 연습하기
+- [X] 프롬프트 설계: LLM이 원하는 역할을 명확히 수행하도록 지시하는 프롬프트(Prompt) 초안 작성하기 (예: "너는 날씨 캐스터야. 다음 데이터를 가지고 오늘 날씨를 친절하게 설명해줘.")
+- [X] 실험: temperature, max_tokens 같은 파라미터를 바꿔보며 가장 자연스러운 답변을 찾는 실험 진행하기
+- [X] 버전 관리
+- [X] LLM 연동 기능 구현 내용을 commit하고 push하기
+- [X] GitHub에서 main 브랜치로 Pull Request(PR)를 생성하고, 직접 merge하며 코드 합치기 연습하기
 
 # 3주차: LangChain으로 구조화하기
 ## 목표: RAG 기본 개념 이해, LangChain 프레임워크를 사용해 더 체계적인 구조로 개선
 
 ### LangChain 도입
-- [ ] LangChain 도입을 위한 새로운 브랜치 생성하기 (git checkout -b feature/langchain-refactor)
-- [ ] langchain 라이브러리 설치
+- [ ] LangChain 라이브러리 설치
 - [ ] 학습: LangChain의 기본 개념(LCEL, Chain)과 동작 원리 간단히 학습하기
 - [ ] 코드 리팩토링
 - [ ] 기존의 API 호출 함수와 LLM 호출 함수를 LangChain의 Runnable 형태로 각각 감싸기
@@ -49,7 +47,7 @@
 
 ### Function Calling 구현
 
-- [ ] Function Calling 기능 추가를 위한 브랜치 생성하기 (git checkout -b feature/function-calling-agent)
+- [ ] Function Calling 기능 추가를 위한 브랜치 생성하기 
 - [ ] Tool 정의: 1주차에 만들었던 '날씨 API 호출 함수'를 LLM이 이해할 수 있도록 설명(Docstring)과 함께 명확하게 정의하기
 - [ ] 에이전트 생성: LangChain 또는 OpenAI의 Function Calling 기능을 사용하여, 사용자 질문("서울 날씨 어때?")을 받으면 LLM이 스스로 판단하여 정의된 함수(get_weather(city="seoul"))를 호출하도록 에이전트 만들기
 - [ ] 최종 통합: 에이전트가 함수를 호출하고 얻은 결과를 다시 LLM에게 넘겨, 최종 답변을 생성하도록 전체 흐름 완성하기
