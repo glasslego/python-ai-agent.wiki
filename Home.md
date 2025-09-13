@@ -15,6 +15,7 @@
 * [[ LangChain과-Hugging-Face ]]
 
 # FunctionCalling
+* [[ Function-Calling과-Tool-Calling ]]
 
 # LangGraph
 
