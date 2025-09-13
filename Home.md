@@ -6,12 +6,19 @@
 * [[ LLM-활용-방법 ]]
 * [[ LLM(대규모-언어-모델)-활용-가이드 ]]
 
-# RAG 과 LangChain
+# RAG
 * [[ RAG-구현-과정-상세-정리 ]]
 * [[ RAG(Retrieval‐Augmented-Generation)-예시 ]]
+
+# LangChain
 * [[ LangChain-개념 ]]
 * [[ LangChain과-Hugging-Face ]]
 
+# FunctionCalling
+
+# LangGraph
+
+---
 # 뉴스 분석 agent
 ## 데이터 분석 관련
 ### 데이터 전처리 관련
