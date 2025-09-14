@@ -18,6 +18,7 @@
 * [[ Function-Calling과-Tool-Calling ]]
 
 # LangGraph
+* [[ LangGraph ]]
 
 ---
 # 뉴스 분석 agent
